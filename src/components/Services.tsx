@@ -48,38 +48,38 @@ export default function Services() {
     <section id="servicios" className="section">
       <SectionHead
         eyebrow="Servicios"
-        title={<>Todo lo que tu producto<br />necesita, en un mismo equipo.</>}
-        sub="Desde una landing hasta un sistema a medida — cobramos por valor, no por reuniones."
+        title={<>Diseño web, sistemas a medida<br />y automatización en un solo equipo.</>}
+        sub="Desde una landing page hasta un sistema a medida — cobramos por valor, no por reuniones."
       />
       <div className="bento">
         <ServiceCard
-          big accent icon="workflow" title="Sistemas a medida"
-          desc="Aplicaciones internas, dashboards, paneles de gestión. Stack moderno (Next.js, Postgres, etc.) y código que podés mantener."
+          big accent icon="workflow" title="Desarrollo de Sistemas a Medida"
+          desc="CRM, paneles de gestión y aplicaciones web para empresas argentinas. Stack moderno (Next.js, Postgres) y código que podés mantener. Sistema de gestión web para pequeñas empresas desde cero."
           span="span 6"
         />
         <ServiceCard
-          icon="layout" title="Landing pages"
-          desc="Diseño + copy + deploy en 1–2 semanas. Optimizadas para convertir."
+          icon="layout" title="Landing Pages para Publicidad"
+          desc="Diseño + copy + deploy en 1–2 semanas. Optimizadas para Meta Ads y Google Ads."
           span="span 3"
         />
         <ServiceCard
-          icon="building" title="Sitios institucionales"
-          desc="La cara online de tu empresa. CMS para que edites sin tocarnos."
+          icon="building" title="Diseño Web para Pymes"
+          desc="Página web profesional para tu empresa. CMS para editar sin depender de nadie."
           span="span 3"
         />
         <ServiceCard
-          icon="cart" title="E-commerce"
-          desc="Tiendao, Shopify o headless. Pasarelas locales (MP, Modo, Stripe)."
+          icon="cart" title="Tiendas Online con WooCommerce"
+          desc="Ecommerce a medida para pymes argentinas. Pasarelas locales (MP, Modo, Stripe)."
           span="span 4"
         />
         <ServiceCard
-          icon="spark" title="Automatizaciones"
-          desc="n8n, Make, Zapier o código. Que tu equipo deje de hacer lo aburrido."
+          icon="spark" title="Automatización de Procesos"
+          desc="WhatsApp, CRM, facturación, turnos. Que tu equipo deje de hacer lo repetitivo."
           span="span 4"
         />
         <ServiceCard
-          icon="plug" title="Integraciones"
-          desc="APIs, webhooks, CRM, ERPs. Conectamos lo que ya tenés."
+          icon="plug" title="Integraciones entre Plataformas"
+          desc="APIs, webhooks, CRM, ERPs. Conectamos los sistemas que ya usás."
           span="span 4"
         />
       </div>

@@ -1,0 +1,16 @@
+{
+  "name": "Actify — Desarrollo Web y Sistemas para Pymes",
+  "short_name": "Actify",
+  "description": "Diseño web, sistemas a medida y automatizaciones para pymes en Argentina.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#013BFF",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

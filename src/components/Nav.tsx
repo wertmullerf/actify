@@ -18,10 +18,10 @@ export default function Nav() {
       <div className="nav-inner">
         <a href="#" className="logo">Actify<span className="logo-dot">.</span></a>
         <nav className="nav-links">
-          <a href="#servicios">Servicios</a>
-          <a href="#trabajos">Trabajos</a>
-          <a href="#proceso">Proceso</a>
-          <a href="#faq">FAQ</a>
+          <a href="/#servicios">Servicios</a>
+          <a href="/precios">Precios</a>
+          <a href="/blog">Blog</a>
+          <a href="/#faq">FAQ</a>
         </nav>
         <a href="#contacto" className="btn btn--primary btn--sm">
           Hablemos <Icon name="arrow-right" size={14} />

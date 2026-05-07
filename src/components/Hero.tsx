@@ -141,14 +141,14 @@ export default function Hero() {
           </div>
 
           <h1 className="hero-title">
-            Software que hace<br />
-            <span className="grad-text">crecer tu negocio</span>.
+            Desarrollo Web y Sistemas<br />
+            <span className="grad-text">para Pymes en Argentina</span>.
           </h1>
 
           <p className="hero-sub">
-            Somos un equipo chico, profesional y cercano. Diseñamos y construimos
-            web, sistemas a medida y automatizaciones — sin precios prohibitivos
-            ni reuniones eternas.
+            Somos un equipo chico, profesional y cercano. Diseñamos webs para pymes,
+            construimos sistemas a medida y automatizamos procesos — sin precios de
+            agencia ni reuniones eternas.
           </p>
 
           <div className="hero-actions">
