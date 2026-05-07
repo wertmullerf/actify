@@ -10,6 +10,16 @@
 !.yarn/releases
 !.yarn/versions
 
+# claude
+.claude
+
+# Claude
+.claude
+.claude.md
+
+## AGENTS
+AGENTS.md
+
 # testing
 /coverage
 
